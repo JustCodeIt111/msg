@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Beautiful Anisa 💕</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+    <!-- Elegant Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-container">
+            <div class="heart-animation">
+                <div class="beating-heart">💕</div>
+            </div>
+
+            <h2 class="loading-title">Creating Magic For You</h2>
+
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <div class="progress-text" id="progressPercent">0%</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content" id="mainContent">
+        <!-- Background with subtle particles -->
+        <div class="particle-bg" id="particleBg"></div>
+
+        <!-- Main Rose Display -->
+        <div class="rose-container">
+            <div class="rose-image-wrapper" id="roseWrapper">
+                <img src="https://i.pinimg.com/736x/0f/8b/56/0f8b56645a330e8f14b9083ae85f58da.jpg"
+                     alt="Beautiful Rose" class="rose-image" id="roseImage">
+                <div class="rose-glow"></div>
+
+                <!-- Text Overlay that appears on rose -->
+                <div class="love-text-overlay" id="loveText">
+                    <div class="love-message">I Love You</div>
+                    <div class="anisa-name">Anisa</div>
+                </div>
+            </div>
+
+            <!-- Bouquet that appears later -->
+            <div class="bouquet-wrapper" id="bouquetWrapper">
+                <img src="https://img.freepik.com/free-photo/valentine-s-day-table-set-with-roses-plate_23-2148752656.jpg"
+                     alt="Beautiful Bouquet" class="bouquet-image" id="bouquetImage">
+                <div class="bouquet-glow"></div>
+            </div>
+        </div>
+
+        <!-- Romantic Title -->
+        <div class="romantic-title">
+            <h1 class="main-title" id="mainTitle">
+                <span class="word">My</span>
+                <span class="word">Beautiful</span>
+                <span class="word special-name">Anisa</span>
+            </h1>
+        </div>
+
+        <!-- Poem -->
+        <div class="poem-container">
+            <div class="poem-line">Si fillim jet ms e paragjyko vizatimin e par hahaha</div>
+            <div class="poem-line">Trendafilat duken mir t pakten</div>
+            <div class="poem-line">Ti je Zemra Ime dhe nk dua qe t merzitesh kurr</div>
+            <div class="poem-line">Shpresoj qe t ket pelqyer sadopak supriza ime Te dua shumm (provoji dhe love explosions jet) 💕</div>
+        </div>
+
+        <!-- Control Buttons -->
+        <div class="controls-panel">
+            <button class="magic-button" id="showLoveBtn">💕 Show Love Message</button>
+            <button class="magic-button" id="explosionBtn">✨ Love Explosion</button>
+            <button class="magic-button" id="bouquetBtn">🌹 Show Bouquet</button>
+        </div>
+
+        <!-- Click instruction -->
+        <div class="click-instruction">
+            <p>💕 Click anywhere to create hearts 💕</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
